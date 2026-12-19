@@ -1,0 +1,476 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #FAF9F6;
+    color: #34332F;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    height: 75px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #EAE8E2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #64527D;
+}
+
+.nav-subtitle {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #99958E;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 65px 0 45px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #92849F;
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 12px;
+    color: #39343F;
+}
+
+.welcome-description {
+    color: #858078;
+    line-height: 1.7;
+    max-width: 520px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.primary-button {
+    background-color: #75618E;
+    color: white;
+    border: none;
+    padding: 14px 23px;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    background-color: #5F4C77;
+    transform: translateY(-2px);
+}
+
+.full-button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 70px;
+}
+
+.stat-card {
+    background-color: white;
+    border: 1px solid #ECEAE5;
+    border-radius: 13px;
+    padding: 23px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.stat-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #F0EBF5;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.stat-card p {
+    font-size: 12px;
+    color: #8A867F;
+    margin-bottom: 6px;
+}
+
+.stat-card h2 {
+    font-size: 24px;
+    color: #39343F;
+}
+
+/* =========================
+   JOURNAL SECTION
+========================= */
+
+.journal-section {
+    padding-bottom: 80px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-container {
+    margin-bottom: 22px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #E7E4DE;
+    border-radius: 10px;
+    background-color: white;
+    outline: none;
+}
+
+.search-container input:focus {
+    border-color: #9B89B0;
+}
+
+/* =========================
+   CATEGORY FILTERS
+========================= */
+
+.filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-button {
+    padding: 10px 17px;
+    border-radius: 30px;
+    border: 1px solid #E7E4DE;
+    background-color: white;
+    color: #77736D;
+    transition: 0.2s;
+}
+
+.filter-button:hover {
+    border-color: #9B89B0;
+}
+
+.filter-button.active {
+    background-color: #75618E;
+    color: white;
+    border-color: #75618E;
+}
+
+/* =========================
+   JOURNAL ENTRY CARDS
+========================= */
+
+.entries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.entry-card {
+    background-color: white;
+    border: 1px solid #ECEAE5;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.2s;
+    min-width: 0;
+}
+
+.entry-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(50, 40, 60, 0.06);
+}
+
+.entry-visual {
+    height: 115px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.entry-visual.movie {
+    background-color: #EEE7F5;
+}
+
+.entry-visual.tv {
+    background-color: #E4EDF4;
+}
+
+.entry-visual.book {
+    background-color: #E5EEE5;
+}
+
+.entry-visual.game {
+    background-color: #F5E9DF;
+}
+
+.entry-category {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #75618E;
+    background-color: #F0EBF5;
+    padding: 6px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.entry-card h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.entry-rating {
+    color: #D69C42;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.entry-review {
+    font-size: 13px;
+    color: #858078;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.entry-date {
+    font-size: 11px;
+    color: #A09B93;
+    margin-bottom: 15px;
+}
+
+.entry-actions {
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid #F0EEE9;
+    padding-top: 14px;
+}
+
+.entry-actions button {
+    background: none;
+    border: none;
+    color: #75618E;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.entry-actions button:hover {
+    text-decoration: underline;
+}
+
+.entry-actions .delete-button {
+    color: #C16E6E;
+}
+
+.loading-message,
+.empty-message {
+    color: #969189;
+    padding: 30px 0;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background-color: rgba(35, 30, 40, 0.45);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 24px;
+}
+
+.close-button {
+    border: none;
+    background: none;
+    font-size: 30px;
+    color: #999;
+    line-height: 1;
+}
+
+#entryForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#entryForm label {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 15px 0 8px;
+}
+
+#entryForm input,
+#entryForm select,
+#entryForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E7E4DE;
+    border-radius: 8px;
+    background-color: #FFFEFC;
+    outline: none;
+}
+
+#entryForm input:focus,
+#entryForm select:focus,
+#entryForm textarea:focus {
+    border-color: #9B89B0;
+}
+
+#entryForm textarea {
+    resize: vertical;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .entries-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        height: 65px;
+    }
+
+    .nav-subtitle {
+        display: none;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 0;
+    }
+
+    .stats-container {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 20px;
+    }
+
+    .entries-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-container {
+        gap: 7px;
+    }
+
+    .filter-button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}

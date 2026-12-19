@@ -4,6 +4,7 @@ require("dotenv").config();
 
 const app = express();
 
+app.use(express.static("public"));
 app.use(express.json());
 
 // Import and connect journal routes
@@ -17,10 +18,6 @@ mongoose.connect(process.env.MONGODB_URI)
     .catch((error) => {
         console.error("MongoDB connection error:", error);
     });
-
-app.get("/", (req, res) => {
-    res.send("Media Journal API is running!");
-});
 
 const PORT = process.env.PORT || 3000;
 

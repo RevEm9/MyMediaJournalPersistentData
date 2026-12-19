@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Media Journal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/luf8piy.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">✦ My Media Journal</div>
+        <span class="nav-subtitle">YOUR PERSONAL COLLECTION</span>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL MEDIA COLLECTION</p>
+                <h1>Your life, in stories.</h1>
+                <p class="welcome-description">
+                    Keep track of the movies, shows, books, and games
+                    that make an impression on you.
+                </p>
+            </div>
+
+            <button id="addEntryBtn" class="primary-button">
+                + Add an Entry
+            </button>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <span class="stat-icon">📚</span>
+                <div>
+                    <p>Total Entries</p>
+                    <h2 id="totalEntries">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">⭐</span>
+                <div>
+                    <p>Average Rating</p>
+                    <h2 id="averageRating">0.0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🎬</span>
+                <div>
+                    <p>Movies & Shows</p>
+                    <h2 id="screenEntries">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🎮</span>
+                <div>
+                    <p>Books & Games</p>
+                    <h2 id="otherEntries">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Journal Entries -->
+        <section class="journal-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR COLLECTION</p>
+                    <h2>My Journal</h2>
+                </div>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your journal..."
+                >
+            </div>
+
+            <!-- Category Filters -->
+            <div class="filter-container">
+                <button class="filter-button active" data-filter="All">
+                    All
+                </button>
+
+                <button class="filter-button" data-filter="Movie">
+                    🎬 Movies
+                </button>
+
+                <button class="filter-button" data-filter="TV Show">
+                    📺 TV Shows
+                </button>
+
+                <button class="filter-button" data-filter="Book">
+                    📖 Books
+                </button>
+
+                <button class="filter-button" data-filter="Video Game">
+                    🎮 Games
+                </button>
+            </div>
+
+            <!-- Entries appear here through JavaScript -->
+            <div id="entriesContainer" class="entries-grid">
+                <p class="loading-message">Loading your journal...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Add/Edit Entry Modal -->
+    <div id="entryModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <div>
+                    <p class="eyebrow">YOUR JOURNAL</p>
+                    <h2 id="modalTitle">Add a New Entry</h2>
+                </div>
+
+                <button id="closeModalBtn" class="close-button">
+                    &times;
+                </button>
+            </div>
+
+            <form id="entryForm">
+
+                <label for="title">Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="What did you experience?"
+                    required
+                >
+
+                <label for="mediaType">Media Type</label>
+                <select id="mediaType" required>
+                    <option value="">Select a category</option>
+                    <option value="Movie">Movie</option>
+                    <option value="TV Show">TV Show</option>
+                    <option value="Book">Book</option>
+                    <option value="Video Game">Video Game</option>
+                </select>
+
+                <label for="rating">Your Rating</label>
+                <select id="rating" required>
+                    <option value="">Select a rating</option>
+                    <option value="1">⭐ 1 / 5</option>
+                    <option value="2">⭐⭐ 2 / 5</option>
+                    <option value="3">⭐⭐⭐ 3 / 5</option>
+                    <option value="4">⭐⭐⭐⭐ 4 / 5</option>
+                    <option value="5">⭐⭐⭐⭐⭐ 5 / 5</option>
+                </select>
+
+                <label for="dateExperienced">Date Experienced</label>
+                <input
+                    type="date"
+                    id="dateExperienced"
+                    required
+                >
+
+                <label for="review">Your Review</label>
+                <textarea
+                    id="review"
+                    placeholder="Write down your thoughts..."
+                    rows="4"
+                ></textarea>
+
+                <button type="submit" id="saveEntryBtn" class="primary-button full-button">
+                    Save Entry
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
