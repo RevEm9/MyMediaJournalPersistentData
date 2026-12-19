@@ -10,9 +10,11 @@
 }
 
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #FAF9F6;
+font-family: "monarcha", serif;
+font-weight: 400;
+font-style: normal;
     color: #34332F;
+    /* background-color: #fdf2de; */
 }
 
 button, input, select, textarea {
@@ -35,7 +37,7 @@ button {
 
 .navbar {
     height: 75px;
-    background-color: #FFFFFF;
+    background-color: #FBF8EE;
     border-bottom: 1px solid #EAE8E2;
     display: flex;
     align-items: center;
@@ -46,7 +48,7 @@ button {
 .logo {
     font-size: 20px;
     font-weight: 700;
-    color: #64527D;
+    color: #596E4E;
 }
 
 .nav-subtitle {
@@ -78,7 +80,7 @@ button {
 .welcome-section h1 {
     font-size: clamp(32px, 5vw, 48px);
     margin-bottom: 12px;
-    color: #39343F;
+    color: #343f36;
 }
 
 .welcome-description {
@@ -92,7 +94,7 @@ button {
 ========================= */
 
 .primary-button {
-    background-color: #75618E;
+    background-color: #618e6f;
     color: white;
     border: none;
     padding: 14px 23px;
@@ -123,7 +125,7 @@ button {
 }
 
 .stat-card {
-    background-color: white;
+    background-color: #FBF8EE;
     border: 1px solid #ECEAE5;
     border-radius: 13px;
     padding: 23px;
@@ -183,7 +185,7 @@ button {
     padding: 15px 18px;
     border: 1px solid #E7E4DE;
     border-radius: 10px;
-    background-color: white;
+    background-color: #FBF8EE;
     outline: none;
 }
 
@@ -216,9 +218,9 @@ button {
 }
 
 .filter-button.active {
-    background-color: #75618E;
+    background-color: #618e6f;
     color: white;
-    border-color: #75618E;
+    border-color: #618e62;
 }
 
 /* =========================
@@ -232,7 +234,7 @@ button {
 }
 
 .entry-card {
-    background-color: white;
+    background-color: #FBF8EE;
     border: 1px solid #ECEAE5;
     border-radius: 14px;
     padding: 22px;
@@ -359,7 +361,7 @@ button {
 }
 
 .modal-content {
-    background-color: white;
+    background-color: #FBF8EE;
     width: 100%;
     max-width: 500px;
     max-height: 90vh;
@@ -473,4 +475,11 @@ button {
         padding: 9px 12px;
         font-size: 12px;
     }
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 12px;
+    color: #99958E;
 }
