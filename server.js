@@ -3,6 +3,8 @@ const express = require("express");
 const mongoose = require("mongoose");
 require("dotenv").config();
 
+const Entry = require("./models/Entry");
+
 // Initialize Express
 const app = express();
 
